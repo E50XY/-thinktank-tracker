@@ -1,0 +1,32 @@
+[
+  {
+    "institution": "UNEP",
+    "region": "国际组织",
+    "default_domain": "energy_climate",
+    "title": "新闻稿 - UNEP - UN Environment Programme",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Yjc5UGNzcVh3SDZnc2ZWcXlpTThvckhQMkVENjhYUUhsekVLQV94M09yenNoaEFEanV0aXJaRlU2THMxYzJ6eWNyUUYtY3B2NUJ6R2p5b0xBUThVbkpsSUNIOExBV0RkTS1Z?oc=5",
+    "summary": "新闻稿 UNEP - UN Environment Programme",
+    "published_utc": "2026-12-19T19:35:11+00:00",
+    "has_clock_time": true,
+    "feed": "https://news.google.com/rss/search?q=site:unep.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+    "fp": "06c405c854a673ec",
+    "first_seen": "2026-12-19T22:49:07.202639+00:00",
+    "domain": "energy_climate",
+    "points_zh": []
+  },
+  {
+    "institution": "FAO",
+    "region": "国际组织",
+    "default_domain": "agri_food",
+    "title": "木材生产与土地利用中的: 杨树与柳树 - Food and Agriculture Organization",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42eVIzaW12U1Zna295MXE4bUFZaS1KVjJ0Uk5tWjgtdTVHMzk0dTJ1VEdVWi1FS1luQTdVNjQzaU4xNHQyZU4tZFZMMWtYV3JTa1E3dE9YVl9QVVJfejdUc2VlLXJVekRoalE?oc=5",
+    "summary": "木材生产与土地利用中的: 杨树与柳树 Food and Agriculture Organization",
+    "published_utc": "2026-12-19T07:34:27+00:00",
+    "has_clock_time": true,
+    "feed": "https://news.google.com/rss/search?q=site:fao.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+    "fp": "abc3f859ee1dbe1c",
+    "first_seen": "2026-12-19T22:49:07.202639+00:00",
+    "domain": "agri_food",
+    "points_zh": []
+  }
+]
