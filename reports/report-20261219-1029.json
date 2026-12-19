@@ -1,0 +1,32 @@
+[
+  {
+    "institution": "Adam Smith Institute",
+    "region": "英国",
+    "default_domain": "governance",
+    "title": "All economics is merely footnotes to Adam Smith - or wrong, obviously",
+    "link": "https://www.adamsmith.org/blog/all-economics-is-merely-footnotes-to-adam-smith-or-wrong-obviously",
+    "summary": "By Tim Worstall Adam Smith supported caps in interest rates. Not wholly, not forcefully, but as a pragmatic solution to a particular point. Those willing to pay high interest rates are the profligate, schemester - even the profligate schemester - types. If interest rates can float to anywhere then that willingness to a…",
+    "published_utc": "2026-12-19T06:30:46+00:00",
+    "has_clock_time": true,
+    "feed": "https://www.adamsmith.org/blog?format=rss",
+    "fp": "b2bbe6fa8c057e42",
+    "first_seen": "2026-12-19T10:29:22.516816+00:00",
+    "domain": "macro_finance",
+    "points_zh": []
+  },
+  {
+    "institution": "WTO – ERSD",
+    "region": "国际组织",
+    "default_domain": "dev_trade",
+    "title": "搜索 通报 - ePing SPS&TBT platform",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaWkxneFZJd29RZmVJcGRrOGg1VlFmWUh0TFczSFc3SEJjUUhUQ1ZJZ29EbU1vNVlNYktRNW5iREE0ZnJYT1hmZHMyOGJXQ3hFbHpuMzJfakZvV19ZSldHLVg2WkFOc0hqWmNzZ25jaGt3Yk0?oc=5",
+    "summary": "搜索 通报 ePing SPS&TBT platform",
+    "published_utc": "2026-12-19T04:20:05+00:00",
+    "has_clock_time": true,
+    "feed": "https://news.google.com/rss/search?q=site:wto.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+    "fp": "facd1326afde856d",
+    "first_seen": "2026-12-19T10:29:22.516816+00:00",
+    "domain": "sci_tech",
+    "points_zh": []
+  }
+]
