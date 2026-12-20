@@ -1,0 +1,47 @@
+[
+  {
+    "institution": "Adam Smith Institute",
+    "region": "英国",
+    "default_domain": "governance",
+    "title": "Calling Mr. O’Leary, Mr. O’Leary to the white telephone please",
+    "link": "https://www.adamsmith.org/blog/calling-mr-oleary-mr-oleary-to-the-white-telephone-please",
+    "summary": "By Tim Worstall This idea of capping rail fares seems more than a little odd . From next year, anytime tickets for long-distance rail journeys of more than 70 miles will face a 60p-a-mile cap. Some rail fares could be 50% cheaper and the difference between peak and off-peak fares could narrow massively. Possibly even w…",
+    "published_utc": "2026-12-20T06:30:46+00:00",
+    "has_clock_time": true,
+    "feed": "https://www.adamsmith.org/blog?format=rss",
+    "fp": "7cc3568df91a15d5",
+    "first_seen": "2026-12-20T07:41:16.730151+00:00",
+    "domain": "sci_tech",
+    "points_zh": []
+  },
+  {
+    "institution": "CSEP",
+    "region": "印度",
+    "default_domain": "macro_finance",
+    "title": "Cyclones, Fiscal Resilience, and Climate Budgeting in Odisha",
+    "link": "https://csep.org/blog/cyclones-fiscal-resilience-and-climate-budgeting-in-odisha/",
+    "summary": "",
+    "published_utc": "2026-12-19T23:48:57+00:00",
+    "has_clock_time": true,
+    "feed": "https://csep.org/rss.xml",
+    "fp": "14158fd5c6b29322",
+    "first_seen": "2026-12-20T07:41:16.730151+00:00",
+    "domain": "macro_finance",
+    "points_zh": []
+  },
+  {
+    "institution": "CSEP",
+    "region": "印度",
+    "default_domain": "macro_finance",
+    "title": "Cyclones, Fiscal Resilience, and Climate Budgeting in Odisha",
+    "link": "https://csep.org/blog/cyclones-fiscal-resilience-and-climate-budgeting-in-odisha/?utm_source=rss&utm_medium=rss&utm_campaign=cyclones-fiscal-resilience-and-climate-budgeting-in-odisha",
+    "summary": "Kritima Bhapta discusses the question, whether Odisha’s fiscal framework has kept pace with its disaster management, and whether its climate budget provides the resources to withstand the next major storm. The post Cyclones, Fiscal Resilience, and Climate Budgeting in Odisha first appeared on CSEP .",
+    "published_utc": "2026-12-19T13:01:05+00:00",
+    "has_clock_time": true,
+    "feed": "https://csep.org/blog/feed",
+    "fp": "a8fda577632a14c1",
+    "first_seen": "2026-12-20T07:41:16.730151+00:00",
+    "domain": "macro_finance",
+    "points_zh": []
+  }
+]
