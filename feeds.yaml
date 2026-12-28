@@ -50,12 +50,11 @@ feeds:
     via_news_fallback: true
     status: ok_via_news
     diagnostics:
-    - https://unctad.org/rss.xml → HTTP 404,0 条
-    - https://unctad.org/news/rss → HTTP 404,0 条
-    - 首页 https://unctad.org/ → HTTP 200
-    - 首页声明了 0 个候选
+    - https://unctad.org/rss.xml → HTTP 403,0 条
+    - https://unctad.org/news/rss → HTTP 403,0 条
+    - 首页 https://unctad.org/ → HTTP 403
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:unctad.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,59 条
+    - https://news.google.com/rss/search?q=site:unctad.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,100 条
     note: ''
   WHO:
     name: WHO
@@ -67,7 +66,7 @@ feeds:
     via_news_fallback: false
     status: ok
     diagnostics:
-    - https://www.who.int/rss-feeds/news-english.xml → 可用,109 条
+    - https://www.who.int/rss-feeds/news-english.xml → 可用,83 条
     - https://www.who.int/feeds/entity/mediacentre/news/en/rss.xml → HTTP 404,0 条
     note: ''
   IFPRI:
@@ -107,15 +106,16 @@ feeds:
     homepage: https://www.wider.unu.edu
     region: 国际组织
     default_domain: dev_trade
-    feeds: []
-    via_news_fallback: false
-    status: no_feed_found
+    feeds:
+    - https://news.google.com/rss/search?q=site:wider.unu.edu&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+    via_news_fallback: true
+    status: ok_via_news
     diagnostics:
     - https://www.wider.unu.edu/rss.xml → HTTP 403,0 条
     - https://www.wider.unu.edu/feed → HTTP 403,0 条
     - 首页 https://www.wider.unu.edu/ → HTTP 403
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:wider.unu.edu&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:wider.unu.edu&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
     note: ''
   IPCC:
     name: IPCC
@@ -143,7 +143,7 @@ feeds:
     - https://www.iea.org/rss/all → HTTP 403,0 条
     - 首页 https://www.iea.org/ → HTTP 403
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:iea.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,11 条
+    - https://news.google.com/rss/search?q=site:iea.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,68 条
     note: ''
   UNEP:
     name: UNEP
@@ -159,7 +159,7 @@ feeds:
     - 首页 https://www.unep.org/en → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:unep.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,58 条
+    - https://news.google.com/rss/search?q=site:unep.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,100 条
     note: ''
   WTO – ERSD:
     name: WTO – ERSD
@@ -174,7 +174,7 @@ feeds:
     - 首页 https://www.wto.org/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:wto.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,13 条
+    - https://news.google.com/rss/search?q=site:wto.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,12 条
     note: ''
   Center for Global Development (CGD):
     name: Center for Global Development (CGD)
@@ -248,7 +248,7 @@ feeds:
     status: ok_via_news
     diagnostics:
     - https://www.undp.org/rss.xml → HTTP 404,0 条
-    - https://www.undp.org/feed → HTTP 403,0 条
+    - https://www.undp.org/feed → HTTP 404,0 条
     - 首页 https://www.undp.org/ → HTTP 403
     - 常见路径命中 0 个
     - https://news.google.com/rss/search?q=site:undp.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,100 条
@@ -296,7 +296,7 @@ feeds:
     - https://www.irena.org/rss → HTTP 403,0 条
     - 首页 https://www.irena.org/ → HTTP 403
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:irena.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,48 条
+    - https://news.google.com/rss/search?q=site:irena.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,56 条
     note: ''
   European Commission – JRC:
     name: European Commission – JRC
@@ -339,10 +339,9 @@ feeds:
     diagnostics:
     - https://www.iisd.org/rss.xml → HTTP 200,0 条
     - https://www.iisd.org/feed → HTTP 403,0 条
-    - 首页 https://www.iisd.org/ → HTTP 200
-    - 首页声明了 0 个候选
+    - 首页 https://www.iisd.org/ → HTTP 403
     - 常见路径命中 1 个
-    - https://news.google.com/rss/search?q=site:iisd.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,7 条
+    - https://news.google.com/rss/search?q=site:iisd.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,18 条
     note: ''
   World Inequality Lab:
     name: World Inequality Lab
@@ -409,7 +408,7 @@ feeds:
     - 首页 https://www.ilo.org/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:ilo.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,57 条
+    - https://news.google.com/rss/search?q=site:ilo.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,100 条
     note: ''
   Think 20 (T20):
     name: Think 20 (T20)
@@ -420,7 +419,7 @@ feeds:
     via_news_fallback: false
     status: no_feed_found
     diagnostics:
-    - https://t20.org/feed/ → HTTP 200,0 条
+    - https://t20.org/feed/ → HTTP 403,0 条
     - 首页 https://t20.org/ → HTTP 403
     - 常见路径命中 0 个
     - https://news.google.com/rss/search?q=site:t20.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
@@ -469,7 +468,7 @@ feeds:
     - 首页 https://www.bis.org/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 3 个
-    - https://www.bis.org/rss.xml → 可用,8 条
+    - https://www.bis.org/rss.xml → 可用,6 条
     - https://www.bis.org/de/rss.xml → 可用,1 条
     - https://www.bis.org/fr/rss.xml → HTTP 200,0 条
     note: ''
@@ -484,8 +483,8 @@ feeds:
     via_news_fallback: false
     status: ok
     diagnostics:
-    - https://www.nber.org/rss/new.xml → 可用,35 条
-    - https://back.nber.org/rss/new.xml → 可用,35 条
+    - https://www.nber.org/rss/new.xml → 可用,20 条
+    - https://back.nber.org/rss/new.xml → 可用,20 条
     note: ''
   Pew Research Center:
     name: Pew Research Center
@@ -590,7 +589,7 @@ feeds:
     - 首页 https://www.ineteconomics.org/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:ineteconomics.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:ineteconomics.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 429,0 条
     note: ''
   Atlantic Council:
     name: Atlantic Council
@@ -697,7 +696,7 @@ feeds:
     - 首页 https://www.brookings.edu/ → HTTP 200
     - 首页声明了 3 个候选
     - https://www.brookings.edu/comments/feed/ → HTTP 302,0 条
-    - https://www.brookings.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.brookings.edu%2F&format=xml → HTTP 200,0 条
+    - https://www.brookings.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.brookings.edu%2F&format=xml&lang=en → HTTP 200,0 条
     - 常见路径命中 0 个
     - https://news.google.com/rss/search?q=site:brookings.edu&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,100 条
     note: ''
@@ -751,17 +750,17 @@ feeds:
     homepage: https://www.chathamhouse.org
     region: 英国
     default_domain: geopolitics
-    feeds:
-    - https://news.google.com/rss/search?q=site:chathamhouse.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-    via_news_fallback: true
-    status: ok_via_news
+    feeds: []
+    via_news_fallback: false
+    status: no_feed_found
     diagnostics:
     - https://www.chathamhouse.org/rss/publications → HTTP 403,0 条
     - https://www.chathamhouse.org/rss.xml → HTTP 403,0 条
     - https://www.chathamhouse.org/feed → HTTP 403,0 条
-    - 首页 https://www.chathamhouse.org/ → HTTP 403
+    - 首页 https://www.chathamhouse.org/ → HTTP 200
+    - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:chathamhouse.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,2 条
+    - https://news.google.com/rss/search?q=site:chathamhouse.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 429,0 条
     note: ''
   Resolution Foundation:
     name: Resolution Foundation
@@ -791,7 +790,7 @@ feeds:
     - https://www.ippr.org/feed → HTTP 404,0 条
     - 首页 https://www.ippr.org/ → HTTP 200
     - 首页声明了 1 个候选
-    - https://www.ippr.org/feed.rss → 可用,50 条
+    - https://www.ippr.org/feed.rss → 可用,49 条
     note: ''
   Urban Institute:
     name: Urban Institute
@@ -808,7 +807,7 @@ feeds:
     - 首页 https://www.urban.org/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:urban.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,2 条
+    - https://news.google.com/rss/search?q=site:urban.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,4 条
     note: ''
   Adam Smith Institute:
     name: Adam Smith Institute
@@ -945,16 +944,13 @@ feeds:
     homepage: https://www.ifo.de
     region: 德国
     default_domain: macro_finance
-    feeds: []
+    feeds:
+    - https://www.ifo.de/rss.xml
     via_news_fallback: false
-    status: no_feed_found
+    status: ok
     diagnostics:
-    - https://www.ifo.de/rss.xml → HTTP 200,0 条
+    - https://www.ifo.de/rss.xml → 可用,50 条
     - https://www.ifo.de/rss/news → HTTP 200,0 条
-    - 首页 https://www.ifo.de/ifo-startseite → HTTP 200
-    - 首页声明了 0 个候选
-    - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:ifo.de&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
   Center for American Progress (CAP):
     name: Center for American Progress (CAP)
@@ -972,7 +968,7 @@ feeds:
     - https://www.americanprogress.org/comments/feed/ → HTTP 301,0 条
     - https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2F&format=xml&lang=en → HTTP 200,0 条
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:americanprogress.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,2 条
+    - https://news.google.com/rss/search?q=site:americanprogress.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
     note: ''
   Milken Institute:
     name: Milken Institute
@@ -1020,7 +1016,7 @@ feeds:
     - https://www.bruegel.org/feed → HTTP 403,0 条
     - 首页 https://www.bruegel.org/ → HTTP 403
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:bruegel.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,21 条
+    - https://news.google.com/rss/search?q=site:bruegel.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,27 条
     note: ''
   ZEW:
     name: ZEW
@@ -1044,31 +1040,31 @@ feeds:
     homepage: https://ecfr.eu
     region: 欧盟
     default_domain: geopolitics
-    feeds: []
+    feeds:
+    - https://ecfr.eu/feed/
     via_news_fallback: false
-    status: no_feed_found
+    status: ok
     diagnostics:
     - 首页 https://ecfr.eu/ → HTTP 200
     - 首页声明了 1 个候选
-    - https://ecfr.eu/feed/ → HTTP 403,0 条
-    - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:ecfr.eu&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://ecfr.eu/feed/ → 可用,25 条
     note: ''
   DIW Berlin:
     name: DIW Berlin
     homepage: https://www.diw.de
     region: 德国
     default_domain: macro_finance
-    feeds: []
-    via_news_fallback: false
-    status: no_feed_found
+    feeds:
+    - https://news.google.com/rss/search?q=site:diw.de&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+    via_news_fallback: true
+    status: ok_via_news
     diagnostics:
     - https://www.diw.de/rss.xml → HTTP 404,0 条
     - https://www.diw.de/de/diw_01.c.402075.de/rss.xml → HTTP 200,0 条
     - 首页 https://www.diw.de/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:diw.de&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:diw.de&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
     note: ''
   Institut Montaigne:
     name: Institut Montaigne
@@ -1089,17 +1085,16 @@ feeds:
     homepage: https://www.ifw-kiel.de
     region: 德国
     default_domain: macro_finance
-    feeds:
-    - https://news.google.com/rss/search?q=site:kielinstitut.de&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-    via_news_fallback: true
-    status: ok_via_news
+    feeds: []
+    via_news_fallback: false
+    status: no_feed_found
     diagnostics:
     - https://www.ifw-kiel.de/rss/ → HTTP 301,0 条
     - https://www.ifw-kiel.de/de/rss.xml → HTTP 301,0 条
     - 首页 https://www.kielinstitut.de/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:kielinstitut.de&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
+    - https://news.google.com/rss/search?q=site:kielinstitut.de&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
   SWP:
     name: SWP
@@ -1200,13 +1195,13 @@ feeds:
     region: 波兰
     default_domain: geopolitics
     feeds:
-    - https://www.osw.waw.pl/en/rss.xml
+    - https://www.osw.waw.pl/rss.xml
     via_news_fallback: false
     status: ok
     diagnostics:
-    - 首页 https://www.osw.waw.pl/ → HTTP 403
-    - 常见路径命中 1 个
-    - https://www.osw.waw.pl/en/rss.xml → 可用,10 条
+    - 首页 https://www.osw.waw.pl/pl → HTTP 200
+    - 首页声明了 1 个候选
+    - https://www.osw.waw.pl/rss.xml → 可用,10 条
     note: ''
   OFCE:
     name: OFCE
@@ -1219,10 +1214,10 @@ feeds:
     diagnostics:
     - https://www.ofce.sciences-po.fr/rss.xml → HTTP 301,0 条
     - https://www.ofce.sciences-po.fr/blog/feed.php → HTTP 301,0 条
-    - 首页 https://www.ofce.fr/ → HTTP 200
+    - 首页 https://ife.eco/ofce/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:ofce.fr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:ife.eco&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
   Real Instituto Elcano:
     name: Real Instituto Elcano
@@ -1285,7 +1280,7 @@ feeds:
     - 首页 https://odi.org/en/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:odi.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
+    - https://news.google.com/rss/search?q=site:odi.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,2 条
     note: ''
   CPB Netherlands:
     name: CPB Netherlands
@@ -1313,8 +1308,7 @@ feeds:
     status: ok_via_news
     diagnostics:
     - https://www.imemo.ru/rss → HTTP 200,0 条
-    - 首页 https://www.imemo.ru/ → HTTP 200
-    - 首页声明了 0 个候选
+    - 首页 https://www.imemo.ru → 请求失败 ReadTimeout
     - 常见路径命中 0 个
     - https://news.google.com/rss/search?q=site:imemo.ru&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,6 条
     note: ''
@@ -1366,7 +1360,7 @@ feeds:
     - 首页 https://www.jiia.or.jp/jpn/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:jiia.or.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
+    - https://news.google.com/rss/search?q=site:jiia.or.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,2 条
     note: ''
   New America:
     name: New America
@@ -1423,11 +1417,11 @@ feeds:
     - 首页 https://valdaiclub.com/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 5 个
-    - https://valdaiclub.com/feed → 可用,13 条
-    - https://valdaiclub.com/feed/ → 可用,13 条
-    - https://valdaiclub.com/rss.xml → 可用,13 条
-    - https://valdaiclub.com/feed.xml → 可用,13 条
-    - https://valdaiclub.com/atom.xml → 可用,13 条
+    - https://valdaiclub.com/feed → 可用,14 条
+    - https://valdaiclub.com/feed/ → 可用,14 条
+    - https://valdaiclub.com/rss.xml → 可用,14 条
+    - https://valdaiclub.com/feed.xml → 可用,14 条
+    - https://valdaiclub.com/atom.xml → 可用,14 条
     note: ''
   三菱総合研究所 (MRI):
     name: 三菱総合研究所 (MRI)
@@ -1438,8 +1432,8 @@ feeds:
     via_news_fallback: false
     status: no_feed_found
     diagnostics:
-    - https://www.mri.co.jp/rss/news.xml → HTTP 404,0 条
-    - 首页 https://www.mri.co.jp/ → HTTP 404
+    - https://www.mri.co.jp/rss/news.xml → HTTP 202,0 条
+    - 首页 https://www.mri.co.jp/ → HTTP 202
     - 常见路径命中 0 个
     - https://news.google.com/rss/search?q=site:mri.co.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
@@ -1455,7 +1449,7 @@ feeds:
     - 首页 https://cigs.canon/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:cigs.canon&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:cigs.canon&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 429,0 条
     note: ''
   日本経済研究センター (JCER):
     name: 日本経済研究センター (JCER)
@@ -1487,7 +1481,7 @@ feeds:
     - https://www.asaninst.org/feed/ → HTTP 403,0 条
     - 首页 https://www.asaninst.org/ → HTTP 403
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:asaninst.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
+    - https://news.google.com/rss/search?q=site:asaninst.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,11 条
     note: ''
   総合研究開発機構 (NIRA):
     name: 総合研究開発機構 (NIRA)
@@ -1517,7 +1511,7 @@ feeds:
     - 首页 https://www.kiet.re.kr/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:kiet.re.kr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,2 条
+    - https://news.google.com/rss/search?q=site:kiet.re.kr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,3 条
     note: ''
   Observer Research Foundation (ORF):
     name: Observer Research Foundation (ORF)
@@ -1534,7 +1528,7 @@ feeds:
     - 首页 https://www.orfonline.org/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:orfonline.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,6 条
+    - https://news.google.com/rss/search?q=site:orfonline.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,8 条
     note: ''
   NCAER:
     name: NCAER
@@ -1545,7 +1539,7 @@ feeds:
     via_news_fallback: false
     status: no_feed_found
     diagnostics:
-    - 首页 https://www.ncaer.org/ → HTTP 525
+    - 首页 https://www.ncaer.org/ → HTTP 403
     - 常见路径命中 0 个
     - https://news.google.com/rss/search?q=site:ncaer.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
@@ -1554,28 +1548,33 @@ feeds:
     homepage: https://www.yeosijae.org
     region: 韩国
     default_domain: governance
-    feeds: []
+    feeds:
+    - https://www.taejaefci.org/rss
+    - https://www.taejaefci.org/rss/
     via_news_fallback: false
-    status: no_feed_found
+    status: ok
     diagnostics:
-    - 首页 https://www.yeosijae.org/ → HTTP 520
-    - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:yeosijae.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - 首页 https://www.taejaefci.org/ → HTTP 200
+    - 首页声明了 0 个候选
+    - 常见路径命中 2 个
+    - https://www.taejaefci.org/rss → 可用,50 条
+    - https://www.taejaefci.org/rss/ → 可用,50 条
     note: ''
   한국개발연구원 (KDI):
     name: 한국개발연구원 (KDI)
     homepage: https://www.kdi.re.kr
     region: 韩国
     default_domain: macro_finance
-    feeds: []
-    via_news_fallback: false
-    status: no_feed_found
+    feeds:
+    - https://news.google.com/rss/search?q=site:kdi.re.kr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+    via_news_fallback: true
+    status: ok_via_news
     diagnostics:
     - https://www.kdi.re.kr/rss/rss.jsp → HTTP 200,0 条
     - 首页 https://www.kdi.re.kr/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:kdi.re.kr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:kdi.re.kr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
     note: ''
   野村総合研究所 (NRI):
     name: 野村総合研究所 (NRI)
@@ -1591,22 +1590,23 @@ feeds:
     - 首页 https://www.nri.com/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:nri.com&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,27 条
+    - https://news.google.com/rss/search?q=site:nri.com&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,33 条
     note: ''
   Takshashila Institution:
     name: Takshashila Institution
     homepage: https://takshashila.org.in
     region: 印度
     default_domain: geopolitics
-    feeds: []
-    via_news_fallback: false
-    status: no_feed_found
+    feeds:
+    - https://news.google.com/rss/search?q=site:takshashila.org.in&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+    via_news_fallback: true
+    status: ok_via_news
     diagnostics:
     - https://takshashila.org.in/feed → HTTP 404,0 条
     - 首页 https://takshashila.org.in/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:takshashila.org.in&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:takshashila.org.in&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
     note: ''
   CSIS Indonesia:
     name: CSIS Indonesia
@@ -1677,46 +1677,39 @@ feeds:
     region: 新加坡
     default_domain: geopolitics
     feeds:
-    - https://www.iseas.edu.sg/?feed=rss2
+    - https://www.iseas.edu.sg/feed/
     via_news_fallback: false
     status: ok
     diagnostics:
-    - https://www.iseas.edu.sg/feed/ → HTTP 301,0 条
-    - 首页 https://www.iseas.edu.sg/ → HTTP 200
-    - 首页声明了 2 个候选
-    - https://www.iseas.edu.sg/comments/feed/ → HTTP 301,0 条
-    - 常见路径命中 1 个
-    - https://www.iseas.edu.sg/?feed=rss2 → 可用,10 条
+    - https://www.iseas.edu.sg/feed/ → 可用,10 条
     note: ''
   アジア経済研究所 (IDE-JETRO):
     name: アジア経済研究所 (IDE-JETRO)
     homepage: https://www.ide.go.jp
     region: 日本
     default_domain: dev_trade
-    feeds:
-    - https://news.google.com/rss/search?q=site:ide.go.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-    via_news_fallback: true
-    status: ok_via_news
+    feeds: []
+    via_news_fallback: false
+    status: no_feed_found
     diagnostics:
     - https://www.ide.go.jp/Japanese/rss.xml → HTTP 403,0 条
     - 首页 https://www.ide.go.jp/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:ide.go.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,27 条
+    - https://news.google.com/rss/search?q=site:ide.go.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 429,0 条
     note: ''
   مركز الجزيرة للدراسات (AJ Centre for Studies):
     name: مركز الجزيرة للدراسات (AJ Centre for Studies)
     homepage: https://studies.aljazeera.net
     region: 中东
     default_domain: geopolitics
-    feeds:
-    - https://studies.aljazeera.net/en/rss.xml
+    feeds: []
     via_news_fallback: false
-    status: ok
+    status: no_feed_found
     diagnostics:
-    - 首页 https://studies.aljazeera.net/en → HTTP 200
-    - 首页声明了 4 个候选
-    - https://studies.aljazeera.net/en/rss.xml → 可用,30 条
+    - 首页 https://studies.aljazeera.net/ → HTTP 403
+    - 常见路径命中 0 个
+    - https://news.google.com/rss/search?q=site:studies.aljazeera.net&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
   Lowy Institute:
     name: Lowy Institute
@@ -1728,16 +1721,18 @@ feeds:
     - https://www.lowyinstitute.org/feed/
     - https://www.lowyinstitute.org/rss
     - https://www.lowyinstitute.org/rss/
+    - https://www.lowyinstitute.org/rss.xml
     via_news_fallback: false
     status: ok
     diagnostics:
     - 首页 https://www.lowyinstitute.org/ → HTTP 200
     - 首页声明了 0 个候选
-    - 常见路径命中 4 个
+    - 常见路径命中 5 个
     - https://www.lowyinstitute.org/feed → 可用,50 条
     - https://www.lowyinstitute.org/feed/ → 可用,50 条
     - https://www.lowyinstitute.org/rss → 可用,50 条
     - https://www.lowyinstitute.org/rss/ → 可用,50 条
+    - https://www.lowyinstitute.org/rss.xml → 可用,50 条
     note: ''
   King Faisal Center (KFCRIS):
     name: King Faisal Center (KFCRIS)
@@ -1753,7 +1748,7 @@ feeds:
     - 首页 https://kfcris.com/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:kfcris.com&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,8 条
+    - https://news.google.com/rss/search?q=site:kfcris.com&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,18 条
     note: ''
   ERIA:
     name: ERIA
@@ -1794,8 +1789,9 @@ feeds:
     via_news_fallback: false
     status: no_feed_found
     diagnostics:
-    - https://www.grc.net/feed → HTTP ?,0 条
-    - 首页 https://www.grc.net → 请求失败 ConnectTimeout
+    - https://www.grc.net/feed → HTTP 302,0 条
+    - 首页 https://www.grc.net/ → HTTP 200
+    - 首页声明了 0 个候选
     - 常见路径命中 0 个
     - https://news.google.com/rss/search?q=site:grc.net&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
@@ -1859,29 +1855,27 @@ feeds:
     region: 加拿大
     default_domain: governance
     feeds:
-    - https://news.google.com/rss/search?q=site:cigionline.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-    via_news_fallback: true
-    status: ok_via_news
+    - https://www.cigionline.org/feed/
+    via_news_fallback: false
+    status: ok
     diagnostics:
     - https://www.cigionline.org/rss/ → HTTP 403,0 条
-    - https://www.cigionline.org/feed/ → HTTP 403,0 条
-    - 首页 https://www.cigionline.org/ → HTTP 403
-    - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:cigionline.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,5 条
+    - https://www.cigionline.org/feed/ → 可用,50 条
     note: ''
   Fraser Institute:
     name: Fraser Institute
     homepage: https://www.fraserinstitute.org
     region: 加拿大
     default_domain: governance
-    feeds: []
-    via_news_fallback: false
-    status: no_feed_found
+    feeds:
+    - https://news.google.com/rss/search?q=site:fraserinstitute.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+    via_news_fallback: true
+    status: ok_via_news
     diagnostics:
     - https://www.fraserinstitute.org/rss.xml → HTTP 403,0 条
     - 首页 https://www.fraserinstitute.org/ → HTTP 403
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:fraserinstitute.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
+    - https://news.google.com/rss/search?q=site:fraserinstitute.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
     note: ''
   CEBRI:
     name: CEBRI
@@ -1956,7 +1950,7 @@ feeds:
     - https://portal.fgv.br/rss.xml → HTTP ?,0 条
     - 首页 https://portal.fgv.br → 请求失败 SSLError
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:portal.fgv.br&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,3 条
+    - https://news.google.com/rss/search?q=site:portal.fgv.br&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,4 条
     note: ''
   Israel Democracy Institute:
     name: Israel Democracy Institute
@@ -2025,7 +2019,7 @@ feeds:
     - 首页 https://www.kiep.go.kr/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:kiep.go.kr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,19 条
+    - https://news.google.com/rss/search?q=site:kiep.go.kr&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,41 条
     note: ''
   CSEP:
     name: CSEP
@@ -2047,8 +2041,8 @@ feeds:
     - https://csep.org/publications/feed → HTTP 301,0 条
     - https://csep.org/publications/rss → HTTP 301,0 条
     - https://csep.org/research/feed → HTTP 301,0 条
-    - https://csep.org/blog/feed → 可用,248 条
-    - https://csep.org/blog/feed/ → 可用,248 条
+    - https://csep.org/blog/feed → 可用,254 条
+    - https://csep.org/blog/feed/ → 可用,254 条
     - https://csep.org/?feed=rss2 → HTTP 301,0 条
     - https://csep.org/es/feed/ → HTTP 200,0 条
     note: ''
@@ -2057,16 +2051,15 @@ feeds:
     homepage: https://www.tkfd.or.jp
     region: 日本
     default_domain: governance
-    feeds:
-    - https://news.google.com/rss/search?q=site:tkfd.or.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-    via_news_fallback: true
-    status: ok_via_news
+    feeds: []
+    via_news_fallback: false
+    status: no_feed_found
     diagnostics:
     - https://www.tkfd.or.jp/rss.xml → HTTP 404,0 条
     - 首页 https://www.tkfd.or.jp/ → HTTP 200
     - 首页声明了 0 个候选
     - 常见路径命中 0 个
-    - https://news.google.com/rss/search?q=site:tkfd.or.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → 可用,1 条
+    - https://news.google.com/rss/search?q=site:tkfd.or.jp&hl=zh-CN&gl=CN&ceid=CN:zh-Hans → HTTP 200,0 条
     note: ''
   Grattan Institute:
     name: Grattan Institute
