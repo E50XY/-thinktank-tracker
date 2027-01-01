@@ -1,0 +1,17 @@
+[
+  {
+    "institution": "ADB Institute (ADBI)",
+    "region": "国际组织",
+    "default_domain": "dev_trade",
+    "title": "中文网站更新| 亚洲开发银行 - Asian Development Bank",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xci1CelhEaUZEWXV6TkxJSVNJVXFvUXplZHFnMUk3X0dQQ3hGaWNxRDBOQ3Mtc0V0SWpOUWJkRXlnLWQtNDlqeHRJWm1VUDBJWjlFNw?oc=5",
+    "summary": "中文网站更新| 亚洲开发银行 Asian Development Bank",
+    "published_utc": "2027-01-01T07:30:01+00:00",
+    "has_clock_time": true,
+    "feed": "https://news.google.com/rss/search?q=site:adb.org&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+    "fp": "b6cb97fe17ba9cef",
+    "first_seen": "2027-01-01T22:34:08.474663+00:00",
+    "domain": "dev_trade",
+    "points_zh": []
+  }
+]
